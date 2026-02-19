@@ -1,0 +1,37 @@
+# Settings (may contain allowed command patterns with secrets)
+settings.json
+settings.local.json
+
+# Runtime & session data
+.claude.json
+.claude.json.backup
+history.jsonl
+stats-cache.json
+
+# Transient directories
+backups/
+cache/
+debug/
+downloads/
+file-history/
+ide/
+paste-cache/
+plans/
+session-env/
+shell-snapshots/
+statsig/
+tasks/
+telemetry/
+todos/
+
+# Plugin runtime (marketplace repos & cache are large)
+plugins/marketplaces/
+plugins/cache/
+plugins/config.json
+plugins/install-counts-cache.json
+
+# Project session data (conversation transcripts)
+projects/*/
+
+# OS files
+.DS_Store
