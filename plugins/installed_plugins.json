@@ -4,20 +4,20 @@
     "frontend-design@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/frontend-design/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/frontend-design/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:12:44.170Z",
-        "lastUpdated": "2026-02-19T21:12:44.170Z",
+        "lastUpdated": "2026-03-27T21:47:54.461Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "code-review@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/code-review/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/code-review/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:09:55.006Z",
-        "lastUpdated": "2026-02-19T21:09:55.006Z",
+        "lastUpdated": "2026-03-27T21:47:54.457Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
@@ -34,50 +34,50 @@
     "feature-dev@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/feature-dev/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/feature-dev/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:09:55.556Z",
-        "lastUpdated": "2026-02-19T21:09:55.556Z",
+        "lastUpdated": "2026-03-27T21:47:54.465Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "commit-commands@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/commit-commands/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/commit-commands/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:09:55.831Z",
-        "lastUpdated": "2026-02-19T21:09:55.831Z",
+        "lastUpdated": "2026-03-27T21:47:54.461Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "pr-review-toolkit@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/pr-review-toolkit/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/pr-review-toolkit/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:10:00.199Z",
-        "lastUpdated": "2026-02-19T21:10:00.199Z",
+        "lastUpdated": "2026-03-27T21:47:54.467Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "security-guidance@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/security-guidance/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/security-guidance/2.0.6",
+        "version": "2.0.6",
         "installedAt": "2026-02-19T21:10:00.484Z",
-        "lastUpdated": "2026-02-19T21:10:00.484Z",
-        "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
+        "lastUpdated": "2026-06-13T03:06:03.517Z",
+        "gitCommitSha": "6727cbde6841043be92dce315bb1c26be4e5bc94"
       }
     ],
     "superpowers@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/superpowers/4.3.0",
-        "version": "4.3.0",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3",
+        "version": "6.0.3",
         "installedAt": "2026-02-19T21:10:01.869Z",
-        "lastUpdated": "2026-02-19T21:10:01.869Z",
+        "lastUpdated": "2026-06-30T05:24:12.785Z",
         "gitCommitSha": "a0b9ecce2b25aa7d703138f17650540c2e8b2cde"
       }
     ],
@@ -104,100 +104,100 @@
     "skill-creator@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/skill-creator/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/skill-creator/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:10:07.197Z",
-        "lastUpdated": "2026-02-19T21:10:07.197Z",
+        "lastUpdated": "2026-03-27T21:47:54.475Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "plugin-dev@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/plugin-dev/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/plugin-dev/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:10:07.477Z",
-        "lastUpdated": "2026-02-19T21:10:07.477Z",
+        "lastUpdated": "2026-03-27T21:47:54.488Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "hookify@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/hookify/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/hookify/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:10:07.745Z",
-        "lastUpdated": "2026-02-19T21:10:07.745Z",
+        "lastUpdated": "2026-03-27T21:47:54.476Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "ralph-loop@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/ralph-loop/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/ralph-loop/1.0.0",
+        "version": "1.0.0",
         "installedAt": "2026-02-19T21:10:08.013Z",
-        "lastUpdated": "2026-02-19T21:10:08.013Z",
+        "lastUpdated": "2026-03-30T09:15:54.917Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "explanatory-output-style@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/explanatory-output-style/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/explanatory-output-style/1.0.0",
+        "version": "1.0.0",
         "installedAt": "2026-02-19T21:10:08.286Z",
-        "lastUpdated": "2026-02-19T21:10:08.286Z",
+        "lastUpdated": "2026-03-30T09:15:54.916Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "learning-output-style@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/learning-output-style/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/learning-output-style/1.0.0",
+        "version": "1.0.0",
         "installedAt": "2026-02-19T21:10:12.599Z",
-        "lastUpdated": "2026-02-19T21:10:12.599Z",
+        "lastUpdated": "2026-03-30T09:15:54.916Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "playground@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/playground/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/playground/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:10:12.862Z",
-        "lastUpdated": "2026-02-19T21:10:12.862Z",
+        "lastUpdated": "2026-03-27T21:47:54.469Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "context7@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/context7/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/context7/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:10:13.127Z",
-        "lastUpdated": "2026-02-19T21:10:13.127Z",
+        "lastUpdated": "2026-03-27T21:47:54.447Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ],
     "coderabbit@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/coderabbit/1.0.0",
-        "version": "1.0.0",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/coderabbit/1.1.1",
+        "version": "1.1.1",
         "installedAt": "2026-02-19T21:10:14.327Z",
-        "lastUpdated": "2026-02-19T21:10:14.327Z",
+        "lastUpdated": "2026-05-02T12:10:41.525Z",
         "gitCommitSha": "51651e86d8d71e150e13313f43298f212abb47db"
       }
     ],
     "huggingface-skills@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/huggingface-skills/1.0.0",
-        "version": "1.0.0",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/huggingface-skills/1.0.10",
+        "version": "1.0.10",
         "installedAt": "2026-02-19T21:10:15.483Z",
-        "lastUpdated": "2026-02-19T21:10:15.483Z",
+        "lastUpdated": "2026-06-30T05:24:12.823Z",
         "gitCommitSha": "3f4f55d6264b7baddec94031eeda70780d7e9189"
       }
     ],
@@ -244,10 +244,10 @@
     "github@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/github/8deab8460a9d",
-        "version": "8deab8460a9d",
+        "installPath": "/Users/muhammadaushijri/.claude/plugins/cache/claude-plugins-official/github/6727cbde6841",
+        "version": "6727cbde6841",
         "installedAt": "2026-02-19T21:10:20.875Z",
-        "lastUpdated": "2026-02-19T21:10:20.875Z",
+        "lastUpdated": "2026-03-27T21:47:54.451Z",
         "gitCommitSha": "8deab8460a9d4df5a01315ef722a5ca6b061c074"
       }
     ]

@@ -5,6 +5,14 @@
       "repo": "anthropics/claude-plugins-official"
     },
     "installLocation": "/Users/muhammadaushijri/.claude/plugins/marketplaces/claude-plugins-official",
-    "lastUpdated": "2026-02-19T20:32:25.272Z"
+    "lastUpdated": "2026-06-30T05:24:10.876Z"
+  },
+  "trailofbits": {
+    "source": {
+      "source": "github",
+      "repo": "trailofbits/skills"
+    },
+    "installLocation": "/Users/muhammadaushijri/.claude/plugins/marketplaces/trailofbits",
+    "lastUpdated": "2026-02-25T00:43:14.895Z"
   }
 }
